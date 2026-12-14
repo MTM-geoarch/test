@@ -1,0 +1,1 @@
+#git tiene traccia delle differenze non crea un file nuovo per ogni versione
